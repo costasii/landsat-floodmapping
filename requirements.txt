@@ -1,0 +1,29 @@
+# Core Python libraries
+numpy
+pandas
+matplotlib
+tqdm
+
+# Deep learning
+torch
+torchvision
+scikit-learn
+
+# Remote sensing & geospatial
+rasterio
+shapely
+geopandas
+sentinelhub
+earthengine-api
+gdal
+
+# Optional visualization & notebooks
+jupyterlab
+ipython
+seaborn
+
+# File operations
+pydrive2
+
+# Other utilities
+requests

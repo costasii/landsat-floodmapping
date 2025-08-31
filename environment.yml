@@ -1,0 +1,24 @@
+name: landsat-project
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - matplotlib
+  - tqdm
+  - rasterio
+  - shapely
+  - geopandas
+  - scikit-learn
+  - gdal
+  - pip
+  - pip:
+    - torch
+    - torchvision
+    - sentinelhub
+    - earthengine-api
+    - pydrive2
+    - requests
+    - seaborn
+    - jupyterlab
